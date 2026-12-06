@@ -23,7 +23,7 @@ Installation
 
 Clone the repository:
 
-git clone https://github.com/YOUR-USERNAME/StudentManagementSystem.git
+git clone https://github.com/SohaibMunir1/StudentManagementSustem.git
 
 Navigate to the project folder:
 
